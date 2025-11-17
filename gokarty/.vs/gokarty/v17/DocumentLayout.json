@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\5m\\source\\repos\\gokarty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7F7E51A-9191-F281-1274-4C5E4DCB995A}|gokarty\\gokarty.esproj|c:\\users\\5m\\source\\repos\\gokarty\\gokarty\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B7F7E51A-9191-F281-1274-4C5E4DCB995A}|gokarty\\gokarty.esproj|solutionrelative:gokarty\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\5m\\source\\repos\\gokarty\\gokarty\\src\\App.jsx",
+              "RelativeDocumentMoniker": "gokarty\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\5m\\source\\repos\\gokarty\\gokarty\\src\\App.jsx",
+              "RelativeToolTip": "gokarty\\src\\App.jsx",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2025-11-17T11:43:17.236Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
